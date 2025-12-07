@@ -1,0 +1,27 @@
+# Archivos compilados de Maven
+target/
+
+# Configuración de IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# Configuración de IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Configuración de IDE - VSCode
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+*~
